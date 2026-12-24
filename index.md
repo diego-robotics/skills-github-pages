@@ -24,7 +24,7 @@ title: Diego Millerand
     <img src="{{ post.image | relative_url }}"
          alt="{{ post.image_alt | escape }}"
          loading="lazy"
-         style="display: block; width: 100%; max-width: 520px; height: auto;">
+         style="display: block; width: 360px; max-width: 100%; height: auto;">
   </a>
   {% endif %}
 </article>
