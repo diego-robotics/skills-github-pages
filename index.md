@@ -2,33 +2,30 @@
 title: Diego Millerand
 ---
 
-**Mechatronics Engineer | Design, Integration & Testing**
+<p>Mechatronics Engineer · Design, Integration &amp; Testing</p>
 
-I hold an engineering degree in Mechatronics and Embedded Systems
-from ESIGELEC and an MSc in Robotics from Cranfield University.
-My projects combine mechanical design, embedded software and hands-on testing.
+<p>
+  <a href="{{ '/assets/docs/Diego_Millerand_CV.pdf' | relative_url }}"
+     target="_blank" rel="noopener">
+    View my CV (PDF, opens in a new tab)
+  </a>
+</p>
 
-## Featured project — Wind turbine blade inspection robot
+<h2>Projects</h2>
 
-I designed a suction-based hexapod in SolidWorks and simulated its gait
-in ROS 2 and Gazebo. I built and programmed a single-leg prototype
-and recorded pressure during 80 adhesion and load tests.
-
-The full robot was evaluated in simulation; the physical tests
-focused on the single-leg prototype.
-
-[View the project and source code](https://github.com/diego-robotics/Design-of-Crawler-Robot-for-Wind-Turbine-Blade-Surface-Inspection)
-
-## Other engineering projects
-
-### Hydrogen permeation test cell — CEA-Liten
-I defined around 40 functional requirements and designed a test cell
-in SolidWorks to study how bending a metal membrane affects hydrogen permeation.
-
-### Mars rover — Olympus Rover Trials
-I simulated waypoint navigation, integrated ROS 2 in Docker, programmed
-ESP32 actuators in C++, and tested teleoperation with live onboard video.
-
-## Contact
-
-[GitHub](https://github.com/diego-robotics)
+{% for post in site.categories.projects %}
+<article>
+  <h3>
+    <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+  </h3>
+  {% if post.image %}
+  <a href="{{ post.url | relative_url }}"
+     aria-label="View project: {{ post.title | escape }}">
+    <img src="{{ post.image | relative_url }}"
+         alt="{{ post.image_alt | escape }}"
+         loading="lazy"
+         style="display: block; width: 100%; max-width: 520px; height: auto;">
+  </a>
+  {% endif %}
+</article>
+{% endfor %}
