@@ -13,6 +13,21 @@ title: Diego Millerand
 
 <h2>Projects</h2>
 
+<style>
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 600px) {
+    .project-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<div class="project-grid">
 {% for post in site.categories.projects %}
 <article>
   <h3>
@@ -29,3 +44,4 @@ title: Diego Millerand
   {% endif %}
 </article>
 {% endfor %}
+</div>
