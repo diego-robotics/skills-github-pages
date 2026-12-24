@@ -5,7 +5,7 @@ title: Diego Millerand
 <p>Mechatronics Engineer · Design, Integration &amp; Testing</p>
 
 <p>
-  <a href="{{ '/assets/docs/Diego_Millerand_CV.pdf' | relative_url }}"
+  <a href="{{ '/assets/docs/Diego_Millerand_CV_EN.pdf' | relative_url }}"
      target="_blank" rel="noopener">
     View my CV (PDF, opens in a new tab)
   </a>
